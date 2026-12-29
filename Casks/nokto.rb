@@ -1,6 +1,6 @@
 cask "nokto" do
-  version "0.8.0"
-  sha256 "44437b1b4cf38d996c8d74c6778bcab943aa65c5e4fc7ce69690def37557b437"
+  version "0.9.0"
+  sha256 "2ce9949428f12acd671836a240de5980b3c8922321b7f8701ce8e7fc2f24e0c2"
 
   url "https://github.com/nokto-app/nokto/releases/download/v#{version}/Nokto-#{version}.dmg"
   name "Nokto"
