@@ -1,9 +1,9 @@
-cask "nokto" do
-  version "0.9.0"
-  sha256 "2ce9949428f12acd671836a240de5980b3c8922321b7f8701ce8e7fc2f24e0c2"
+cask "irbis" do
+  version "0.10.0"
+  sha256 "b0027059a72beca3970dd0765b20e73c650f7b36018a864b293c3338b3064aeb"
 
-  url "https://github.com/nokto-app/nokto/releases/download/v#{version}/Nokto-#{version}.dmg"
-  name "Nokto"
+  url "https://github.com/nokto-app/irbis/releases/download/v#{version}/Irbis-#{version}.dmg"
+  name "Irbis"
   desc "Terminal where anything you point at becomes its own coding agent"
   homepage "https://noktoterm.xyz/"
 
@@ -16,7 +16,7 @@ cask "nokto" do
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
-  app "Nokto.app"
+  app "Irbis.app"
 
   zap trash: [
     "~/Library/Application Support/dev.rithik.nokto.native",
@@ -26,7 +26,7 @@ cask "nokto" do
   ]
 
   caveats <<~EOS
-    Nokto is not signed with an Apple Developer account yet, so macOS blocks it the first time.
+    Irbis is not signed with an Apple Developer account yet, so macOS blocks it the first time.
     Open it once, then go to System Settings, Privacy & Security, and press Open Anyway.
   EOS
 end
