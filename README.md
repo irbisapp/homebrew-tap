@@ -1,6 +1,6 @@
 # Irbis for Homebrew
 
-Install [Irbis](https://noktoterm.xyz), the terminal where anything you point at becomes its own coding agent:
+Install [Irbis](https://onirbis.xyz), the terminal where anything you point at becomes its own coding agent:
 
 ```sh
 brew install --cask irbisapp/tap/irbis

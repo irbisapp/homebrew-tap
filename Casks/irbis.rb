@@ -5,7 +5,7 @@ cask "irbis" do
   url "https://github.com/irbisapp/irbis/releases/download/v#{version}/Irbis-#{version}.dmg"
   name "Irbis"
   desc "Terminal where anything you point at becomes its own coding agent"
-  homepage "https://noktoterm.xyz/"
+  homepage "https://onirbis.xyz/"
 
   livecheck do
     url :url
