@@ -1,6 +1,6 @@
 cask "irbis" do
-  version "0.12.0"
-  sha256 "006d1d823459792474f83154f185b97868c07e3ee2371e14cb7e247eca701d8b"
+  version "0.12.1"
+  sha256 "8bafdee51311ab7b1c83dda17065b6b7289bb837b962ea41bdfe1ecd1af5bb6e"
 
   url "https://github.com/irbisapp/irbis/releases/download/v#{version}/Irbis-#{version}.dmg"
   name "Irbis"
