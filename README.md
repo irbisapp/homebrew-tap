@@ -3,7 +3,7 @@
 Install [Irbis](https://noktoterm.xyz), the terminal where anything you point at becomes its own coding agent:
 
 ```sh
-brew install --cask nokto-app/tap/irbis
+brew install --cask irbisapp/tap/irbis
 ```
 
 It needs an Apple Silicon Mac with macOS 14 or later.
@@ -12,4 +12,4 @@ Irbis is not signed with an Apple Developer account yet, so macOS blocks it the 
 
 Irbis updates itself. To remove it: `brew uninstall --cask irbis`. Add `--zap` to delete its data too.
 
-The app and its code: [nokto-app/irbis](https://github.com/nokto-app/irbis)
+The app and its code: [irbisapp/irbis](https://github.com/irbisapp/irbis)
